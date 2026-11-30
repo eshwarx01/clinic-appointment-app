@@ -1,0 +1,7 @@
+Doctor Schedule
+
+Monday: 9 AM - 1 PM
+Tuesday: 2 PM - 6 PM
+Wednesday: 9 AM - 1 PM
+
+Appointment timings are subject to availability.
